@@ -3,7 +3,7 @@
 <p align="center">
   <a href="https://afdian.com/item/89af5b38ff8611f1bc1e52540083324c"><img src="https://img.shields.io/badge/爱发电-全平台本地版_¥16.8-946ce6" alt="爱发电 全平台本地版" /></a>
   <a href="https://www.workbuddy.cn/share/asset?shareCode=P6htOumPguAcTUxFBkHF0y&sig=pHEnXmXt4NYWHRgR"><img src="https://img.shields.io/badge/WorkBuddy-一键买断_¥6-2563eb" alt="WorkBuddy 专业版" /></a>
-  <a href="https://github.com/gongyu0918-debug/chinese-official-writing-skill"><img src="https://img.shields.io/badge/开源免费版-MIT_10万%2B安装-16a34a" alt="开源免费版" /></a>
+  <a href="https://github.com/gongyu0918-debug/chinese-official-writing-skill"><img src="https://img.shields.io/badge/开源免费版-全平台_70万%2B安装-16a34a" alt="开源免费版" /></a>
 </p>
 
 <p align="center">
