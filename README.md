@@ -18,7 +18,7 @@
 | 版本 | 定价与渠道 | 适用人群与特点 |
 | --- | --- | --- |
 | **全平台本地版（个人自用）** | [**爱发电 ¥16.8 一次买断**](https://afdian.com/a/dianzhihudie) | 通用 **Claude Code、Codex、Antigravity、Cursor、Trae、OpenClaw、OpenCode** 等所有支持 `SKILL.md` 的客户端；完整本地离线运行、源码透明可自审（适合内网搭配本地模型）、支持个人微调，含 v2.x 后续更新。解压自带纯文本 `00-先看我-安装与授权说明.txt`，可直接让当前 AI 助手一句话自动装好。 |
-| **专业版 + 代远程协助与使用教学** | [**爱发电电铺 ¥66.8**](https://afdian.com/a/dianzhihudie) | 含全平台本地版 + 一对一远程将本 Skill 安装跑通与正确使用教学（服务时间：工作日 19:00–21:00、周末 14:00–21:00，有事顺延；**不含 Codex/Antigravity/Claude Code 等客户端安装与红头/模板定制，请自备可用 AI 客户端与大模型 API**）。 |
+| **专业版 + 代远程协助与使用教学** | [**爱发电电铺 ¥66.8**](https://afdian.com/a/dianzhihudie) | 含全平台本地版 + 一对一远程将本 Skill 安装跑通与正确使用教学（服务时间：工作日 19:00–22:30、周末 14:00–22:30，有事顺延；**不含 Codex/Antigravity/Claude Code 等客户端安装与红头/模板定制，请自备可用 AI 客户端与大模型 API**）。 |
 | **WorkBuddy 版** | [**WorkBuddy ¥6 一次买断**](https://www.workbuddy.cn/share/asset?shareCode=P6htOumPguAcTUxFBkHF0y&sig=pHEnXmXt4NYWHRgR) | 仅限 **WorkBuddy** 客户端一键安装（市场搜 `chinese-official-writing-pro-workbuddy`），支持 7 天无理由退款，后续更新免费。 |
 | **企业 / 团队部署授权** | [**联系作者私信洽谈**](https://afdian.com/a/dianzhihudie) | 单位、部门或团队多人使用、内网集中部署、接入企业智能体平台，或定制本单位专属红头及公文规范模板。 |
 
